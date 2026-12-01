@@ -1,0 +1,48 @@
+{
+  "name": "plaid-mcp",
+  "version": "0.1.0",
+  "description": "Local-first, Cloudflare-Workers-ready TypeScript MCP server for querying your personal banking accounts, transactions, liabilities, and investments via Plaid.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "plaid-mcp": "dist/index.js",
+    "plaid-mcp-link": "dist/link.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "link": "tsx src/link.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "plaid",
+    "banking",
+    "personal-finance",
+    "cloudflare-workers",
+    "robinhood",
+    "transactions"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
