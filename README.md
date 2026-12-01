@@ -1,5 +1,9 @@
 # plaid-mcp
 
+[![CI](https://github.com/cikasfm/plaid-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/cikasfm/plaid-mcp/actions/workflows/ci.yml)
+[![Coverage](https://img.shields.io/badge/coverage-100%25%20lines%20%7C%2090%25%2B%20enforced-brightgreen)](https://github.com/cikasfm/plaid-mcp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+
 A local-first, **Cloudflare-Workers-ready** TypeScript [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for querying your personal banking accounts, transactions, recurring bills, liabilities, and investments via **Plaid**.
 
 ---
